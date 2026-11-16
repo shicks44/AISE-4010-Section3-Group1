@@ -40,4 +40,5 @@ Expected runtime: about two hours on a laptop CPU, most of it model training in 
 | Stage | Lab | Commit |
 |---|---|---|
 | Stage 1: baselines, MLP, CNN, grid search | Lab 6 | `cd99270` (added after the demo, when the group repo was created) |
-| Stage 2: RNN, LSTM, GRU, TCN, grid search | Lab 9 | record the hash before the demo |
+| Stage 2: RNN, LSTM, GRU, TCN, grid search | Lab 9 | `94ac4fd` |
+| Stage 3: Transformer, HPO, final test, analysis | Lab 11 | record the hash before the demo |
