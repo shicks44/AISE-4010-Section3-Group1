@@ -43,7 +43,7 @@ PY
 python -m jupyter lab
 ```
 
-The check should print a device ending in `GPU:0` and a value of `64.0`. Open the notebook through this JupyterLab session, select its Python kernel, and set `REQUIRE_CUDA = True` in Settings before running the notebook.
+The check should print a device ending in `GPU:0` and a value of `64.0`. Open the notebook through this JupyterLab session, select its Python kernel, and set `REQUIRE_CUDA = True` in the CUDA cell below Settings before running the notebook.
 
 ## Data
 
