@@ -18,7 +18,7 @@ Every hour, forecast the next 24 hours of national electricity load (MW) from th
 pip install -r requirements.txt
 ```
 
-On Google Colab, skip the install; the preinstalled TensorFlow, scikit-learn and pandas are enough. A GPU is not needed.
+On Google Colab, skip the install except for `pip install keras-tuner`, which Section 13 needs; the preinstalled TensorFlow, scikit-learn and pandas are enough. A GPU is not needed.
 
 ### NVIDIA CUDA on Windows
 
@@ -54,11 +54,11 @@ The notebook downloads the CSV into `data/` on its first run. See `data/README.m
 1. Open `AISE4010_Project_Group01.ipynb`.
 2. Restart the kernel and run all cells top to bottom.
 
-Expected runtime: about two hours on a laptop CPU, most of it model training in Sections 7 and 8. The smoke test in Section 10 reloads the saved model and checks its forecasts in a few seconds.
+Expected runtime: about two hours on a laptop CPU, most of it model training in Sections 7 and 8. The first run of Section 13 adds about five hours of hyperparameter search plus one confirmation run; later runs load the saved results. The smoke test in Section 10 reloads the saved model and checks its forecasts in a few seconds.
 
 ## Outputs
 
-`artifacts/` holds the selected model (`best_model.keras`), its configuration and scaling values (`final_config.json`), the grid search table (`grid_results.csv`) and the validation comparison table (`validation_comparison.csv`).
+`artifacts/` holds the selected model (`best_model.keras`), its configuration and scaling values (`final_config.json`), the grid search table (`grid_results.csv`) and the validation comparison table (`validation_comparison.csv`). Section 13 adds the Hyperband trials (`hpo_trials.csv`), the winning configuration (`hpo_best.json`) and its confirmation run (`hpo_best_model.keras`, `hpo_best_run.json`). When these files exist, Section 13 loads them instead of searching again. Keras Tuner's trial checkpoints go to `hpo/`, which is not committed.
 
 ## Checkpoints
 
