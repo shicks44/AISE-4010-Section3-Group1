@@ -20,6 +20,31 @@ pip install -r requirements.txt
 
 On Google Colab, skip the install except for `pip install keras-tuner`, which Section 13 needs; the preinstalled TensorFlow, scikit-learn and pandas are enough. A GPU is not needed.
 
+### NVIDIA CUDA on Windows
+
+Run TensorFlow in Ubuntu on WSL2. After installing WSL2 and completing Ubuntu's first launch, open Ubuntu and run the following commands from the project folder. The TensorFlow extra installs the matching CUDA and cuDNN libraries into a Linux virtual environment.
+
+```bash
+nvidia-smi
+sudo apt-get update
+sudo apt-get install -y python3-venv
+python3 -m venv ~/.venvs/aise4010-cuda
+source ~/.venvs/aise4010-cuda/bin/activate
+python -m pip install -r requirements.txt 'tensorflow[and-cuda]==2.20.0' jupyterlab
+python - <<'PY'
+import tensorflow as tf
+
+tf.config.set_soft_device_placement(False)
+with tf.device("/GPU:0"):
+    matrix = tf.ones((64, 64))
+    result = tf.matmul(matrix, matrix)
+print(result.device, result.numpy()[0, 0])
+PY
+python -m jupyter lab
+```
+
+The check should print a device ending in `GPU:0` and a value of `64.0`. Open the notebook through this JupyterLab session, select its Python kernel, and set `REQUIRE_CUDA = True` in the CUDA cell below Settings before running the notebook.
+
 ## Data
 
 The notebook downloads the CSV into `data/` on its first run. See `data/README.md` to place it by hand.
