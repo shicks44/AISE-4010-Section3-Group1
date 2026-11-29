@@ -1,0 +1,17 @@
+{
+  "model": "TCN",
+  "trial": "057-0",
+  "hyperparameters": {
+    "filters": 48,
+    "kernel_size": 5,
+    "dropout": 0.2,
+    "lr": 0.0009902370757016948
+  },
+  "validation RMSE (MW)": 1728.8252369085833,
+  "trials": 90,
+  "search time (min)": 44.74310614833205,
+  "budget (min)": 60,
+  "max epochs": 60,
+  "factor": 3,
+  "seed": 4010
+}

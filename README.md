@@ -34,7 +34,7 @@ The notebook downloads the CSV into `data/` on its first run. See `data/README.m
 1. Open `AISE4010_Project_Group01.ipynb`.
 2. Restart the kernel and run all cells top to bottom.
 
-Training time depends on the device and model. Section 13 allows up to 120 minutes for search, plus the confirmation run. Section 10 reloads the selected model and checks its forecasts.
+Training time depends on the device and model. Section 13 allows up to 60 minutes for search, plus the confirmation run. Section 10 reloads the selected model and checks its forecasts.
 
 ## Outputs
 
