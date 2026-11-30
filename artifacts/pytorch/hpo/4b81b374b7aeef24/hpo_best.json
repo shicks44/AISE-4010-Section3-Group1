@@ -1,0 +1,16 @@
+{
+  "model": "SimpleRNN",
+  "trial": "045-2",
+  "hyperparameters": {
+    "units_1": 128,
+    "units_2": 64,
+    "lr": 0.0010274914751136918
+  },
+  "validation RMSE (MW)": 1940.3080519807472,
+  "trials": 90,
+  "search time (min)": 10.804723900000681,
+  "budget (min)": 60,
+  "max epochs": 60,
+  "factor": 3,
+  "seed": 4010
+}

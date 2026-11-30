@@ -1,0 +1,15 @@
+{
+  "model": "MLP",
+  "trial": "012-3",
+  "hyperparameters": {
+    "units": 256,
+    "lr": 0.0006294056627958661
+  },
+  "validation RMSE (MW)": 1897.7863158779517,
+  "trials": 90,
+  "search time (min)": 4.290318799999174,
+  "budget (min)": 60,
+  "max epochs": 60,
+  "factor": 3,
+  "seed": 4010
+}

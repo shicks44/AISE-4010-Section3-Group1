@@ -1,0 +1,20 @@
+{
+  "model": "Transformer",
+  "trial": "004-2",
+  "hyperparameters": {
+    "patch": 12,
+    "d_model": 64,
+    "heads": 4,
+    "ff_dim": 32,
+    "blocks": 3,
+    "dropout": 0.0,
+    "lr": 0.0006294056627958661
+  },
+  "validation RMSE (MW)": 1674.6417132770614,
+  "trials": 90,
+  "search time (min)": 24.586791439999068,
+  "budget (min)": 60,
+  "max epochs": 60,
+  "factor": 3,
+  "seed": 4010
+}

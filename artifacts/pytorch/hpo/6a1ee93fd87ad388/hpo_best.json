@@ -1,0 +1,16 @@
+{
+  "model": "CNN",
+  "trial": "054-0",
+  "hyperparameters": {
+    "channels": 64,
+    "kernel_size": 5,
+    "lr": 0.0010492149020096548
+  },
+  "validation RMSE (MW)": 1858.4424468655664,
+  "trials": 90,
+  "search time (min)": 9.915960805002154,
+  "budget (min)": 60,
+  "max epochs": 60,
+  "factor": 3,
+  "seed": 4010
+}

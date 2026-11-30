@@ -1,0 +1,6 @@
+,MAE (MW),RMSE (MW),MASE,RMSE gain vs Linear AR (ridge) (%)
+Transformer (HPO),1315.909,2053.179,0.55,2.328
+Linear AR (ridge),1289.693,2102.115,0.539,0.0
+Seasonal naive 168 h,2270.771,3890.995,0.948,-85.099
+Seasonal naive 24 h,4133.296,6316.112,1.726,-200.465
+Persistence,8629.979,10908.74,3.604,-418.941

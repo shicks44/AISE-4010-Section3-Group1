@@ -1,0 +1,16 @@
+{
+  "model": "GRU",
+  "trial": "004-3",
+  "hyperparameters": {
+    "units_1": 128,
+    "units_2": 32,
+    "lr": 0.004206481348039145
+  },
+  "validation RMSE (MW)": 1802.7542199971238,
+  "trials": 90,
+  "search time (min)": 11.99524814333272,
+  "budget (min)": 60,
+  "max epochs": 60,
+  "factor": 3,
+  "seed": 4010
+}

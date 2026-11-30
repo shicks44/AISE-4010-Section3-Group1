@@ -1,0 +1,16 @@
+{
+  "model": "LSTM",
+  "trial": "010-3",
+  "hyperparameters": {
+    "units_1": 128,
+    "units_2": 32,
+    "lr": 0.002793040070706116
+  },
+  "validation RMSE (MW)": 1771.6426641882151,
+  "trials": 90,
+  "search time (min)": 14.239392110003488,
+  "budget (min)": 60,
+  "max epochs": 60,
+  "factor": 3,
+  "seed": 4010
+}
