@@ -36,6 +36,12 @@ The notebook downloads the CSV into `data/` on its first run. See `data/README.m
 
 Training time depends on the device and model. Section 13 allows up to 60 minutes for search, plus the confirmation run. Section 10 reloads the selected model and checks its forecasts.
 
+## Held-out evaluation and dataset reset
+
+Section 14 includes the recorded held-out results. To reproduce them, use the original OPSD data and exported models, set `RUN_FINAL_TEST = True` in Settings, and run the notebook. The finalist is selected on validation before the test windows are built.
+
+For HPO, keep `RUN_FINAL_TEST = False`. In an existing kernel, rerun Section 5 to clear test state and rebuild the training and validation windows. To restore the original dataset and split after an experiment, rerun Sections 2–5 with the original CSV and split settings, then rerun downstream setup. The reset preserves checkpoints and search progress. If an experiment needs fresh training with different data, use a separate `ARTIFACTS` directory and set `USE_SAVED = False` in Section 7.1.
+
 ## Outputs
 
 The PyTorch run writes model checkpoints (`.pt`), validation tables and run metadata to `artifacts/pytorch/`. The exported models contain architecture settings and weights and can be loaded with the notebook's `load_model(path, device)` function.
