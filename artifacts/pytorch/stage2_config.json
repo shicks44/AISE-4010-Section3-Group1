@@ -1,0 +1,29 @@
+{
+  "stage 2 model": "TCN",
+  "grid": {
+    "filters": [
+      16,
+      32
+    ],
+    "kernel_size": [
+      3,
+      5
+    ]
+  },
+  "grid winner": "TCN (filters=32, kernel=3)",
+  "inputs": [
+    "load (scaled)",
+    "hour / 23",
+    "weekday / 6"
+  ],
+  "window": 168,
+  "horizon": 24,
+  "train end": 30240,
+  "validation end": 40320,
+  "mean (MW)": 55740.73046875,
+  "std (MW)": 10063.4375,
+  "epochs": 30,
+  "patience": 6,
+  "batch size": 128,
+  "seed": 4010
+}

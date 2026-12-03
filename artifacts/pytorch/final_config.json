@@ -1,29 +1,36 @@
 {
-  "final model": "TCN",
-  "grid": {
-    "filters": [
-      16,
-      32
-    ],
-    "kernel_size": [
-      3,
-      5
-    ]
+  "final model": "Transformer (HPO)",
+  "checkpoint": "artifacts/pytorch/models/transformer_hpo.pt",
+  "sha256": "9d44f1c96bab356dfbb2079a3a2338d36a48579748459f02a213adeedb072ec7",
+  "config": {
+    "family": "Transformer",
+    "name": "transformer_hpo",
+    "window": 168,
+    "features": 3,
+    "horizon": 24,
+    "lr": 0.0006294056627958661,
+    "patch": 12,
+    "d_model": 64,
+    "heads": 4,
+    "ff_dim": 32,
+    "blocks": 3,
+    "dropout": 0.0
   },
-  "grid winner": "TCN (filters=32, kernel=3)",
+  "seed": 4010,
+  "epochs": 60,
+  "patience": 6,
+  "batch size": 128,
   "inputs": [
     "load (scaled)",
     "hour / 23",
     "weekday / 6"
   ],
+  "time zone": "UTC",
   "window": 168,
   "horizon": 24,
   "train end": 30240,
   "validation end": 40320,
   "mean (MW)": 55740.73046875,
   "std (MW)": 10063.4375,
-  "epochs": 30,
-  "patience": 6,
-  "batch size": 128,
-  "seed": 4010
+  "validation RMSE (MW)": 1756.3577880859375
 }
