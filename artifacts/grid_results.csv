@@ -1,5 +1,0 @@
-,MAE (MW),RMSE (MW),MAE gain (%),RMSE gain (%),parameters,training time (s),inference (ms / window)
-"TCN (filters=32, kernel=5)",1235.6,1880.8,0.4,12.8,58872,508.7,0.178
-"TCN (filters=32, kernel=3)",1259.0,1903.8,-1.5,11.7,36152,571.0,0.164
-"TCN (filters=16, kernel=5)",1332.8,2029.5,-7.5,5.9,15368,332.8,0.128
-"TCN (filters=16, kernel=3)",1406.8,2125.7,-13.4,1.4,9640,314.3,0.115
