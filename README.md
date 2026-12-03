@@ -54,4 +54,6 @@ After an interruption, run the notebook from the top with the same data and sett
 |---|---|---|
 | Stage 1: baselines, MLP, CNN, grid search | Lab 6 | `cd99270` (added after the demo, when the group repo was created) |
 | Stage 2: RNN, LSTM, GRU, TCN, grid search | Lab 9 | `94ac4fd` |
-| Stage 3: Transformer, HPO, final test, analysis | Lab 11 | record the hash before the demo |
+| Stage 3: Transformer, HPO, final test, analysis | Lab 11 | to be confirmed |
+
+Section 19 of the notebook describes what each stage added and what changed between stages.
