@@ -44,7 +44,7 @@ The notebook downloads the CSV into `data/` on its first run. See `data/README.m
 2. Open `AISE4010_Project_Group01.ipynb`. Leave `USE_SAVED = True` (Section 7.1) and `RUN_FINAL_TEST = True` (Settings).
 3. Restart the kernel and run all cells top to bottom.
 
-**Expected runtime.** With the saved models and searches on the CUDA setup, a full run takes about TBD minutes on an NVIDIA RTX 5060 (measured on the final run). A full retrain (`USE_SAVED = False` and a new `ARTIFACTS` directory) takes about 2.5 hours on the same GPU: 121 minutes of Hyperband searches and 29 minutes for the 28 training runs.
+**Expected runtime.** With the saved models and searches on the CUDA setup, a full run takes a few minutes on an NVIDIA RTX 5060. A full retrain (`USE_SAVED = False` and a new `ARTIFACTS` directory) takes about 2.5 hours on the same GPU: 121 minutes of Hyperband searches and 29 minutes for the 28 training runs.
 
 Training time depends on the device and model. Section 13 allows up to 60 minutes per neural model family, plus seven confirmation runs. Completed searches and trial rounds are reused on rerun. Section 13.2 trains the two tuned leaders at two more seeds (about 7 minutes on the GPU). Section 13.3 locks the final model, records its checkpoint hash in `final_config.json`, then reloads it and checks its forecasts.
 
@@ -66,7 +66,6 @@ After an interruption, run the notebook from the top with the same data and sett
 |---|---|---|
 | Stage 1: baselines, MLP, CNN, grid search | Lab 6 | `cd99270` (added after the demo, when the group repo was created) |
 | Stage 2: RNN, LSTM, GRU, TCN, grid search | Lab 9 | `94ac4fd` |
-| Stage 3: Transformer, HPO, final test, analysis | Lab 11 | to be confirmed |
-| Final submission | — | TBD |
+| Stage 3: Transformer, HPO, final test, analysis | Lab 11 | `448e742` (final run) |
 
 Section 19 of the notebook describes what each stage added and what changed between stages.
